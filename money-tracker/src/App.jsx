@@ -8,10 +8,7 @@ function App(){
       <h1>Money Tracker</h1>
       <p>Welcome to the Money Tracker!</p>
     </div>
-    <div>
-      <h1>{accountsData.reduce((accumulator,currentValue)=>accumulator + currentValue.balance,0)}</h1>
-    </div>
-    <TotalBalance/>
+    <TotalBalance accounts={accountsData}/>
     </>
   );
 }
