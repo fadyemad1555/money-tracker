@@ -1,4 +1,5 @@
 import accountsData from "./data/accounts";
+import TotalBalance from "./components/TotalBalance";
 
 function App(){
   return (
@@ -10,6 +11,7 @@ function App(){
     <div>
       <h1>{accountsData.reduce((accumulator,currentValue)=>accumulator + currentValue.balance,0)}</h1>
     </div>
+    <TotalBalance/>
     </>
   );
 }
