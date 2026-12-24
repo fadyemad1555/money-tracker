@@ -1,17 +1,14 @@
 import {
     Card,
-    CardAction,
     CardContent,
-    CardDescription,
-    CardFooter,
     CardHeader,
-    CardTitle,
+    CardTitle
 } from "@/components/ui/card"
 
 export default function TotalBalance({accounts}){
 
     const total = accounts.reduce((accumulator, currentValue) => accumulator + currentValue.balance, 0);
-
+    const formattedTotal = total.toLocaleString('en-EG', { style: 'currency', currency: 'EGP' });
     return (
         <>
             <Card>
@@ -19,7 +16,7 @@ export default function TotalBalance({accounts}){
                     <CardTitle>Total Balance</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p>{total}</p>
+                    <p className="text-4xl font-bold">{formattedTotal}</p>
                 </CardContent>
             </Card>
 

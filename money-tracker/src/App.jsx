@@ -3,13 +3,11 @@ import TotalBalance from "./components/TotalBalance";
 
 function App(){
   return (
-    <>
-    <div className="App">
-      <h1>Money Tracker</h1>
+    <div className="App max-w-md mx-auto p-4 flex flex-col gap-4">
+      <h1 className="text-2xl font-blod">Money Tracker</h1>
       <p>Welcome to the Money Tracker!</p>
+      <TotalBalance accounts={accountsData}/>
     </div>
-    <TotalBalance accounts={accountsData}/>
-    </>
   );
 }
 
