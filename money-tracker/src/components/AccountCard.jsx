@@ -13,7 +13,7 @@ export default function AccountCard({account}){
                     <CardTitle>{account.name}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p className="text-4xl font-bold">{account.balance.toLocaleString('en-EG', { style: 'currency', currency: 'EGP' })}</p>
+                    <p className="text-xl font-bold">{account.balance.toLocaleString('en-EG', { style: 'currency', currency: 'EGP' })}</p>
                 </CardContent>
             </Card>
 

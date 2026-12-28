@@ -11,7 +11,7 @@ export default function TotalBalance({accounts}){
     const formattedTotal = total.toLocaleString('en-EG', { style: 'currency', currency: 'EGP' });
     return (
         <>
-            <Card>
+            <Card className="bg-indigo-700 text-white">
                 <CardHeader>
                     <CardTitle>Total Balance</CardTitle>
                 </CardHeader>
